@@ -8,28 +8,25 @@
 
 # Marxapp
 
-Marxapp is a didactic web application that explores a high-equality global redistribution scenario through transparent, inspectable models.
+Marxapp lets you compare access to essential services across countries and
+explore how redistribution assumptions change the estimated gaps. The globe
+shows six domains — water, energy, food, health, education and internet.
+The [simulation engine](services/sim/src/engine.ts) also models transport
+and monetary income.
 
-The core product idea is simple:
-- Show where essential-service gaps exist today.
-- Simulate what changes under a configurable “Utopia” redistribution run.
-- Explain every output with assumptions, formulas, confidence levels, and source metadata.
+## Compare two scenarios
 
-This project is intentionally educational. It is not a deterministic forecasting system and not an industrial supply-chain optimizer.
+1. Choose a country on the globe. Check the source year and confidence
+   behind a service gap, such as access to water.
+2. In the Utopia simulator, choose the `dignity` target and run the same
+   scenario with low and high organizational efficiency. Keep the ethical
+   priority and transition period fixed.
+3. Compare the remaining gaps and bottlenecks. Open the personal report to
+   inspect the formulas behind the estimated change for a household.
 
-## Why this exists
-
-Public debates about inequality often focus only on money. Marxapp reframes the discussion around concrete essentials:
-- water
-- energy
-- food
-- health
-- education
-- internet
-- transport/logistics (proxy)
-- monetary income (explicitly non-dominant in the model)
-
-The app is designed to make trade-offs visible and debuggable, not ideological.
+The efficiency multipliers and transition costs are assumptions. This exercise
+shows how sensitive a result is to those choices. It cannot predict how a
+policy would play out in a particular country.
 
 ## Current status (v0.1)
 
